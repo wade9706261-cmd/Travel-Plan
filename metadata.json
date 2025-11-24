@@ -1,0 +1,5 @@
+{
+  "name": "Fukuoka Travel Companion",
+  "description": "A minimalist, mobile-first travel itinerary manager for a Fukuoka solo trip, featuring Gemini-powered insights and budget tracking.",
+  "requestFramePermissions": []
+}
